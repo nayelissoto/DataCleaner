@@ -2,11 +2,11 @@
 This package helps users clean datasets in R with tools that identify missing values, remove duplicate rows, summarize data and create a data quality report.
 
 ## Installation
-'''r
+```r
 install.packages("devtools")
 devtools::install_github("nayelissoto/DataCleaner")
 library(DataCleaner)
-'''
+```
 
 ## Functions
 missing_values(): Counts missing values in each column.
@@ -17,24 +17,24 @@ data_report(): Creates a data quality report using an S3 object.
 ## Examples
 
 ### Missing Values
-'''r
+```r
 missing_values(airquality)
-'''
+```
 
 ### Remove Duplicate Rows
-'''r
+```r
 remove_duplicates(iris)
-'''
+```
 
 ### Summarize Data
-'''r
+```r
 summarize_data(airquality)
-'''
+```
 
 ### Data Quality Report
-'''r
+```r
 data_report(airquality)
-'''
+```
 
 ## License
 MIT License
