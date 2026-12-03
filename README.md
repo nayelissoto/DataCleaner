@@ -39,5 +39,5 @@ data_report(airquality)
 ## License
 MIT License
 
-##AI Use Statement
+## AI Use Statement
 No AI was used
