@@ -2,3 +2,4 @@
 
 export(missing_values)
 export(remove_duplicates)
+export(summarize_data)
