@@ -9,10 +9,10 @@ library(DataCleaner)
 ```
 
 ## Functions
--missing_values(): Counts missing values in each column.
--remove_duplicates(): Removes duplicate rows from a dataset.
--summarize_data(): Provides a statistical summary of a dataset.
--data_report(): Creates a data quality report using an S3 object. 
+- missing_values(): Counts missing values in each column.
+- remove_duplicates(): Removes duplicate rows from a dataset.
+- summarize_data(): Provides a statistical summary of a dataset.
+- data_report(): Creates a data quality report using an S3 object. 
 
 ## Examples
 
